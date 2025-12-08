@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Força Total</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1>💪 Força Total</h1>
+            </div>
+
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="navbar-menu" id="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="modalidades.html">Modalidades</a></li>
+                <li><a href="login.html" class="active btn-login">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <section class="login-section">
+        <div class="login-container">
+            <h2>Acesso ao Sistema</h2>
+            <p class="subtitle">Faça login para acessar a área de alunos</p>
+
+            <form id="loginForm" class="login-form">
+                <div class="form-group">
+                    <label for="usuario">Usuário:</label>
+                    <input type="text" id="usuario" name="usuario" placeholder="Digite seu usuário" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha" required>
+                </div>
+
+                <div id="errorMessage" class="error-message"></div>
+
+                <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+            </form>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Academia Força Total. Todos os direitos reservados.</p>
+            <p>Telefone: (11) 3000-0000 | Email: contato@forcatotal.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
